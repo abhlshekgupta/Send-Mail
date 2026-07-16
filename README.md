@@ -3,12 +3,8 @@
 A full-featured, production-ready Gmail-like web application.
 
 ---
-<img width="1894" height="871" alt="Screenshot 2025-11-22 141254" src="https://github.com/user-attachments/assets/a7f3ce3a-b7b8-4125-b6f6-965d96c12018" />
-<img width="1355" height="703" alt="Screenshot 2025-11-22 141311" src="https://github.com/user-attachments/assets/ddaf674f-d928-4bd6-a63f-b87a90173164" />
-<img width="1061" height="678" alt="Screenshot 2025-11-22 141334" src="https://github.com/user-attachments/assets/d8499bcb-52a0-491f-8f5e-a91915004041" />
-
-
-
+<img width="1090" height="715" alt="Screenshot 2026-07-16 192607" src="https://github.com/user-attachments/assets/756760f6-ec25-4e82-bede-a8f6fa0a5ef4" />
+<img width="1914" height="824" alt="Screenshot 2026-07-16 192743" src="https://github.com/user-attachments/assets/e36d2480-29df-4c4f-a7c3-753119f14bfa" />
 
 ---
 
